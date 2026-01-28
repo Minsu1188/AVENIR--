@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --background: oklch(70.7% 0.022 261.325);
+  --foreground: white;
+}
+
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+html {
+  background: var(--background);
+}
+body {
+  background: white;
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
