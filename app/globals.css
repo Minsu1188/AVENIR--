@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
+
 :root {
   --background: oklch(70.7% 0.022 261.325);
   --foreground: white;
+  --text-color: black;
 }
+@theme {
+  --color-primary: var(--text-color);
+  --color-secondary: var(--background);
+  --color-accent: var(--foreground);
 
-
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-family-base: Expanded, sans-serif;
 }
 html {
   background: var(--background);
