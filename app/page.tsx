@@ -9,52 +9,59 @@ export default function Home() {
         <p>"Feel confident every day. Premium comfort, <br /> the best choices curated just for you."</p>
       </div>
       {/* Hero Section */}
-      <section className="relative w-full flex flex-row justify-center overflow-hidden0">
+      <section className="relative w-full h-500px flex items-center justify-center overflow-hidden">
+  
+  <div className="relative flex items-center justify-center w-full h-full">
 
-        {/* Хүрээтэй, бөөрөнхий булантай зураг */}
-        <div className="mb-8 rounded-2xl border-4 border-accent">
-          <Image
-            src="/tsunxx.jpg"
-            alt="Hero Image"
-            width={230}
-            height={70}
-            className="absolute transform -translate-x-85 scale-75 transition-all z-10 opacity-60">
-          </Image>
-          <Image
-            src="/tsamtsnii-poster.jpeg"
-            alt="Hero Image"
-            width={230}
-            height={70}
-            className="absolute transform -translate-x-50 scale-90 transition-all z-20 opacity-80"
+    {/* 1. Хамгийн арын зүүн (z-10) */}
+    <Image
+      src="/office-pants.png"
+      alt="Image 1"
+      width={230}
+      height={350}
+      className="absolute transform -translate-x-75 scale-75 opacity-60 z-10 transition-all rounded-2xl border-2 border-accent/30"
+    />
 
-          />
-          <Image
-            src="/srock-poster.jpeg"
-            alt="Hero Image"
-            width={230}
-            height={70}
-            className="relative z-30 transform scale-110 transition-all"
+    {/* 2. Дунд талын зүүн (z-20) */}
+    <Image
+      src="/tsamtsnii-poster.jpeg"
+      alt="Image 2"
+      width={230}
+      height={350}
+      className="absolute transform -translate-x-37.5 scale-90 opacity-80 z-20 transition-all rounded-2xl border-4 border-accent/50"
+    />
 
-          />
-          <Image
-            src="/office-pants.png"
-            alt="Hero Image"
-            width={230}
-            height={70}
-            className="absolute transform translate-x-50 scale-90 transition-all z-20 opacity-80"
+    {/* 3. ГОЛЫН ЗУРАГ (z-30) - Энэ нь 'relative' байж бусдыгаа төвлөрүүлнэ */}
+    <Image
+      src="/srock-poster.jpeg"
+      alt="Hero Image"
+      width={230}
+      height={350}
+      className="relative z-30 transform scale-110 shadow-2xl rounded-2xl border-4 border-accent"
+    />
 
-          />
-          <Image
-            src="/office-pants.png"
-            alt="Hero Image"
-            width={230}
-            height={70}
-            className="absolute transform translate-x-64 scale-75 transtion-all z-10 opacity-60"
+    {/* 4. Дунд талын баруун (z-20) */}
+    <Image
+      src="/tsunxx.jpg"
+      alt="Image 4"
+      width={230}
+      height={350}
+      className="absolute transform translate-x-37.5 scale-90 opacity-80 z-20 transition-all rounded-2xl border-4 border-accent/50"
+    />
 
-          />
+    {/* 5. Хамгийн арын баруун (z-10) */}
+    <Image
+      src="/office-pants.png"
+      alt="Image 5"
+      width={230}
+      height={350}
+      className="absolute transform translate-x-[300px] scale-75 opacity-60 z-10 transition-all rounded-2xl border-2 border-accent/30"
+    />
 
-        </div>
+  </div>
+</section> 
 
+<div>
         {/* Том үсгээр бичсэн, голлуулсан гарчиг */}
         {/* <h1 className="font-heading text-primary text-4xl md:text-6xl uppercase tracking-widest leading-tight max-w-3xl">
             Өдөр бүр өөртөө <br /> итгэлтэй байгаарай
@@ -70,8 +77,8 @@ export default function Home() {
             Shop Now
           </button> */}
 
-      </section>
-    </main>
+</div>
+          </main>
   );
 }
 
