@@ -4,81 +4,26 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <main className="min-h-screen ">
-      <div className="flex justify-center items-center uppercase text-center text-primary font-family-base text-2xl p-10">
-        <p>"Feel confident every day. Premium comfort, <br /> the best choices curated just for you."</p>
-      </div>
-      {/* Hero Section */}
-      <section className="relative w-full h-500px flex items-center justify-center overflow-hidden">
+    <main className="min-h-[80vh] flex items-center justify-center bg-[#02040a] text-white">
+      <div className="relative text-center px-6">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-150 md:w-300 h-150 bg-blue-600/20 rounded-full blur-[120px] pointer-events-none"></div>
 
-        <div className="relative flex items-center justify-center w-full h-full">
+        <h1 className="relative text-white text-3xl md:text-5xl font-bold tracking-tight max-w-4xl mx-auto leading-[1.2] drop-shadow-2xl">
+          <span className="opacity-90">
+            "Feel confident every day. <br /> 
+            <span >Premium comfort</span>, the best choices curated just for you."
+          </span>
+        </h1>
 
-          {/* 1. Хамгийн арын зүүн (z-10) */}
-          {/* <Image
-            src="/office-pants.png"
-            alt="Image 1"
-            width={230}
-            height={350}
-            className="absolute transform -translate-x-75 scale-75 opacity-60 z-10 transition-all rounded-2xl border-2 border-accent/30"
-          /> */}
-
-          {/* 2. Дунд талын зүүн (z-20) */}
-          {/* <Image
-            src="/tsamtsnii-poster.jpeg"
-            alt="Image 2"
-            width={230}
-            height={350}
-            className="absolute transform -translate-x-37.5 scale-90 opacity-80 z-20 transition-all rounded-2xl border-4 border-accent/50"
-          /> */}
-
-          {/* 3. ГОЛЫН ЗУРАГ (z-30) - Энэ нь 'relative' байж бусдыгаа төвлөрүүлнэ */}
-          {/* <Image
-            src="/srock-poster.jpeg"
-            alt="Hero Image"
-            width={230}
-            height={350}
-            className="relative z-30 transform scale-110 shadow-2xl rounded-2xl border-4 object-contain border-accent"
-          /> */}
-
-          {/* 4. Дунд талын баруун (z-20) */}
-          {/* <Image
-            src="/tsunxx.jpg"
-            alt="Image 4"
-            width={230}
-            height={350}
-            className="absolute transform translate-x-37.5 scale-90 opacity-80 z-20 transition-all rounded-2xl border-4 border-accent/50"
-          /> */}
-
-          {/* 5. Хамгийн арын баруун (z-10) */}
-          {/* <Image
-            src="/office-pants.png"
-            alt="Image 5"
-            width={230}
-            height={350}
-            className="absolute transform translate-x-75 scale-75 opacity-60 z-10 transition-all rounded-2xl border-2 border-accent/30"
-          /> */}
-
+        <div className="mt-10 relative">
+          <button className="px-8 py-3 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-xl shadow-[0_0_30px_rgba(37,99,235,0.3)] transition-all hover:-translate-y-0.5 active:scale-95">
+            Shop Now!
+          </button>
         </div>
-      </section>
-
-      <div>
-        {/* Том үсгээр бичсэн, голлуулсан гарчиг */}
-        {/* <h1 className="font-heading text-primary text-4xl md:text-6xl uppercase tracking-widest leading-tight max-w-3xl">
-            Өдөр бүр өөртөө <br /> итгэлтэй байгаарай
-          </h1> */}
-
-        {/* Тайлбар текст */}
-        {/* <p className="font-body text-primary/80 mt-6 max-w-lg text-lg">
-            Зөвхөн танд зориулсан дээд зэргийн тав тухыг <br /> бид бүрдүүллээ.
-          </p> */}
-
-        {/* Товчлуур */}
-        {/* <button className="mt-10 bg-accent text-secondary px-8 py-3 rounded-full font-bold uppercase tracking-wide hover:opacity-90 transition-all">
-            Shop Now
-          </button> */}
 
       </div>
     </main>
   );
 }
+  
 
